@@ -2,8 +2,10 @@
 
 Business Basecamp OS 보너스 **「내 사업 1:1 이메일 진단 (1회)」**의 작성 웹페이지입니다.
 
-- 라이브: https://jhjy-love.github.io/basecamp-diagnosis/
-- 구성: `index.html` · `styles.css` · `app.js` · `fonts/PretendardVariable.woff2` · `favicon.svg`
+- 저장소: https://github.com/jhjy-love/expert-sniffle (Business Basecamp OS · 1:1 이메일 진단 브리프)
+- 즉시 접속 URL (GitHub 저장소 → jsDelivr CDN): https://cdn.jsdelivr.net/gh/jhjy-love/expert-sniffle@main/index.html
+- GitHub Pages URL (저장소 Settings → Pages → Deploy from a branch → `main` / `/ (root)` 저장 시): https://jhjy-love.github.io/expert-sniffle/
+- 구성: `index.html` · `styles.css` · `app.js` · `fonts/PretendardVariable.woff2` · `favicon.svg` · `og.png`
 - 별도 빌드·서버 없이 정적 파일 그대로 GitHub Pages에서 동작합니다.
 
 ## 질문 구조 (작성 시트 PART 1~5 그대로)
