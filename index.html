@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 사업 1:1 이메일 진단 — 비즈니스 진단 브리프 · Business Basecamp OS</title>
+<meta name="description" content="Business Basecamp OS 보너스 · 내 사업 1:1 이메일 진단. 사업 기본 정보·핵심 숫자·상품·전환·트래픽의 막힌 곳을 5단계로 정리해 보내는 진단 브리프.">
+<meta name="theme-color" content="#0A0E17">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="비즈니스 진단 브리프 — Business Basecamp OS">
+<meta property="og:description" content="당신의 사업을 숫자와 구조로 점검하는 시간입니다. 5단계 진단 브리프를 작성하면 하나의 Executive Brief로 정리됩니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jhjy-love.github.io/basecamp-diagnosis/">
+<meta property="og:image" content="https://jhjy-love.github.io/basecamp-diagnosis/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-glow" aria-hidden="true"></div>
+
+<!-- ============================================================
+     상단 슬림 진행 헤더
+     ============================================================ -->
+<header class="topbar" id="topbar" hidden>
+  <div class="topbar-in">
+    <button type="button" class="brand" id="brandHome" aria-label="처음 화면으로">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-word">BASECAMP OS</span>
+    </button>
+    <div class="step-label">
+      <span class="sl-k">BUSINESS DIAGNOSIS BRIEF</span>
+      <span class="sl-sep" aria-hidden="true">·</span>
+      <span class="sl-v" id="stepLabel">STEP 1 / 5</span>
+    </div>
+    <div class="save-state" id="saveState" aria-live="polite">
+      <span class="save-dot" aria-hidden="true"></span><span id="saveText">임시저장됨</span>
+    </div>
+  </div>
+  <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="globalProgress"></div></div>
+</header>
+
+<main>
+
+<!-- ============================================================
+     INTRO
+     ============================================================ -->
+<section class="view view-intro" id="viewIntro">
+  <div class="intro-grid">
+    <div class="intro-copy">
+      <p class="eyebrow">BUSINESS BASECAMP OS · BONUS 01</p>
+      <h1>당신의 사업을<br>숫자와 구조로<br>점검하는 시간입니다.</h1>
+      <p class="lead">사업을 하다 보면 어디서부터 손대야 할지 막막할 때가 있습니다. 이 브리프는 지금 사업의 숫자와 막힌 곳을 정리해서 보내는 양식입니다. 보내주신 내용을 읽고, 가장 먼저 고칠 곳 하나와 앞으로 7일·30일 동안 할 일을 이메일로 정리해 드립니다.</p>
+      <div class="intro-meta">
+        <span>걸리는 시간 5~10분</span>
+        <span>5단계 · PART 1~5</span>
+        <span>자동 임시저장</span>
+      </div>
+      <div class="intro-cta">
+        <button type="button" class="btn btn-primary btn-xl" id="btnStart">진단 브리프 시작하기<svg class="arr" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn btn-ghost btn-xl" id="btnResume" hidden>처음부터 새로 쓰기</button>
+      </div>
+      <ul class="intro-rules">
+        <li>한 칸에 한두 줄이면 충분합니다. 모르는 칸은 <b>모름</b>으로 표시해 주세요.</li>
+        <li>주민등록번호 · 계좌번호 · 카드번호처럼 따로 관리해야 하는 정보는 적지 마세요.</li>
+        <li>받은 날부터 30일 안에 1회 제출 · 영업일 3~5일 안에 이메일 회신 · 대면/화상 미팅 제외</li>
+      </ul>
+    </div>
+
+    <aside class="intro-sheet" aria-hidden="true">
+      <div class="is-head">
+        <span class="pv-logo">B</span>
+        <span class="is-brand">BUSINESS DIAGNOSIS BRIEF</span>
+        <span class="is-badge">LIVE PREVIEW</span>
+      </div>
+      <div class="is-doc">
+        <div class="is-doc-title">Executive Brief</div>
+        <div class="is-doc-sub">사업을 숫자와 구조로 읽는 한 장의 진단서</div>
+        <div class="is-block">
+          <span class="is-k">PART 1 · 사업 기본 정보</span>
+          <span class="sk sk-w70"></span><span class="sk sk-w45"></span>
+        </div>
+        <div class="is-block">
+          <span class="is-k">PART 2 · 핵심 숫자</span>
+          <div class="is-numrow"><i>판매가</i><b>—</b><i>건당 남는 돈</i><b>—</b><i>마진율</i><b>—</b></div>
+        </div>
+        <div class="is-block">
+          <span class="is-k">PART 3 · 막힌 곳 진단</span>
+          <div class="is-axes"><span>Product</span><span>Conversion</span><span>Traffic</span></div>
+        </div>
+        <div class="is-block">
+          <span class="is-k">PART 4 · 급한 고민 · 30일 목표</span>
+          <span class="sk sk-w55"></span>
+        </div>
+        <div class="is-block">
+          <span class="is-k">PART 5 · 답장 받을 곳</span>
+          <span class="sk sk-w80"></span><span class="sk sk-w35"></span>
+        </div>
+      </div>
+      <div class="is-foot"><span>완성도</span><b>0%</b></div>
+    </aside>
+  </div>
+
+  <ol class="intro-steps">
+    <li><span class="ist-no">01</span><div><b>사업 기본 정보</b><p>어떤 형태의 사업인지, 어디에서 파는지</p></div></li>
+    <li><span class="ist-no">02</span><div><b>핵심 숫자</b><p>판매가·원가·수수료·고정비로 남는 돈 확인</p></div></li>
+    <li><span class="ist-no">03</span><div><b>막힌 곳 진단</b><p>상품 · 전환 · 트래픽, 어디가 막혔는지</p></div></li>
+    <li><span class="ist-no">04</span><div><b>급한 고민과 목표</b><p>1순위 병목과 30일 뒤 원하는 상태</p></div></li>
+    <li><span class="ist-no">05</span><div><b>답장 받을 곳</b><p>이메일과 참고 링크, 전달 방법</p></div></li>
+  </ol>
+
+  <footer class="site-foot">© BUSINESS BASECAMP OS — 1:1 EMAIL DIAGNOSIS BRIEF</footer>
+</section>
+
+<!-- ============================================================
+     FORM VIEW
+     ============================================================ -->
+<section class="view view-form" id="viewForm" hidden>
+  <div class="form-grid">
+
+    <!-- 좌측: 단계형 작성 패널 -->
+    <div class="form-col">
+      <nav class="stepnav" id="stepNav" aria-label="진단 단계"></nav>
+
+      <form id="briefForm" novalidate autocomplete="off">
+
+        <!-- ───────────── STEP 1 · PART 1 ───────────── -->
+        <section class="step-panel" data-step="1" hidden>
+          <header class="step-head">
+            <p class="step-eyebrow">STEP 01 — BUSINESS PROFILE</p>
+            <h2 class="step-title">PART 1. 지금 하는 사업 기본 정보</h2>
+            <p class="step-lead">지금 하는 사업이 어떤 모습인지부터 적어 주세요. 한 칸에 한두 줄이면 충분합니다.</p>
+          </header>
+
+          <div class="fields">
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">1-0</span>
+                <label class="field-label" for="f-brand">브랜드 · 사업명</label>
+                <span class="tag tag-req">필수</span>
+              </div>
+              <p class="field-hint">가명이어도 괜찮습니다. 접수 번호와 완성된 브리프에 이 이름이 표시됩니다.</p>
+              <input class="input" id="f-brand" type="text" data-field="brand" placeholder="예: 모닝브루 (가명 가능)" maxlength="80">
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">1-1</span>
+                <span class="field-label" id="lbl-bizType">어떤 형태의 사업인가요?</span>
+                <span class="tag">하나만</span>
+              </div>
+              <div class="radio-grid" role="radiogroup" aria-labelledby="lbl-bizType">
+                <label class="radio-card"><input type="radio" name="bizType" value="product"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>실물 상품</b><i>스마트스토어 · 쿠팡 · 자사몰 · 오프라인 매장 등</i></span></label>
+                <label class="radio-card"><input type="radio" name="bizType" value="digital"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>디지털 상품</b><i>전자책 · 템플릿 · 강의 · 영상 등</i></span></label>
+                <label class="radio-card"><input type="radio" name="bizType" value="service"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>지식 · 서비스</b><i>코칭 · 컨설팅 · 대행 · 수업 · 수리 등</i></span></label>
+                <label class="radio-card"><input type="radio" name="bizType" value="undecided"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>아직 무엇을 팔지 정하지 못했어요</b></span></label>
+                <label class="radio-card"><input type="radio" name="bizType" value="other"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>기타</b></span></label>
+              </div>
+              <div class="field field-cond" id="bizTypeOtherField" hidden>
+                <div class="field-head"><label class="field-label" for="f-bizTypeOther">기타 — 어떤 형태인가요?</label></div>
+                <input class="input" id="f-bizTypeOther" type="text" data-field="bizTypeOther" placeholder="예: 프리랜스 디자이너 + 온라인 클래스 병행" maxlength="80">
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">1-2</span>
+                <label class="field-label" for="f-oneLiner">파는 상품(또는 서비스)을 한 줄로 설명해 주세요</label>
+              </div>
+              <p class="field-hint">누가, 무엇을, 왜 사는지가 들어가면 좋습니다.</p>
+              <textarea class="input textarea" id="f-oneLiner" data-field="oneLiner" rows="2" maxlength="300" placeholder="예: 아침에 5분 만에 커피를 내리려는 직장인이 사는 200g 원두"></textarea>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">1-3</span>
+                <span class="field-label" id="lbl-stage">지금 어느 단계인가요?</span>
+                <span class="tag">하나만</span>
+              </div>
+              <div class="radio-grid radio-grid-2" role="radiogroup" aria-labelledby="lbl-stage">
+                <label class="radio-card"><input type="radio" name="stage" value="prep"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>준비 중</b><i>아이디어만 있고 아직 만든 것이 없어요</i></span></label>
+                <label class="radio-card"><input type="radio" name="stage" value="pre"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>첫 판매 전</b><i>상품은 있는데 한 건도 팔지 못했어요</i></span></label>
+                <label class="radio-card"><input type="radio" name="stage" value="selling"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>팔고 있어요</b><i>최근 3개월 안에 판매가 있었어요</i></span></label>
+                <label class="radio-card"><input type="radio" name="stage" value="stopped"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>팔았지만 지금은 멈췄어요</b><i>판매가 있었다가 최근에는 쉬고 있어요</i></span></label>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">1-4</span>
+                <span class="field-label" id="lbl-channels">지금 어디에서 파나요?</span>
+                <span class="tag">해당하는 곳 모두</span>
+              </div>
+              <div class="chips" data-multi="channels" role="group" aria-labelledby="lbl-channels">
+                <button type="button" class="chip" data-value="smartstore" aria-pressed="false">스마트스토어</button>
+                <button type="button" class="chip" data-value="coupang" aria-pressed="false">쿠팡</button>
+                <button type="button" class="chip" data-value="landing" aria-pressed="false">내 홈페이지 · 랜딩페이지</button>
+                <button type="button" class="chip" data-value="platform" aria-pressed="false">크몽 · 래피드 · 크티 같은 판매 플랫폼</button>
+                <button type="button" class="chip" data-value="social" aria-pressed="false">인스타그램 · 스레드 · 블로그 · 유튜브</button>
+                <button type="button" class="chip" data-value="offline" aria-pressed="false">오프라인 매장 · 현장</button>
+                <button type="button" class="chip" data-value="referral" aria-pressed="false">지인 소개 · 입소문</button>
+                <button type="button" class="chip" data-value="none" aria-pressed="false">아직 없음</button>
+              </div>
+              <input class="input input-other" id="f-channelOther" type="text" data-field="channelOther" placeholder="기타 — 직접 입력 (예: 당근마켓 · 쿠팡이츠)" maxlength="80">
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">1-5</span>
+                <span class="field-label" id="lbl-team">몇 명이서 하나요?</span>
+              </div>
+              <div class="radio-grid radio-grid-3" role="radiogroup" aria-labelledby="lbl-team">
+                <label class="radio-card"><input type="radio" name="team" value="solo"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>혼자 (1인)</b></span></label>
+                <label class="radio-card"><input type="radio" name="team" value="family"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>가족 · 지인과 함께 (2~3명)</b></span></label>
+                <label class="radio-card"><input type="radio" name="team" value="staff"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>직원이 있어요</b></span></label>
+              </div>
+              <div class="field field-cond" id="staffField" hidden>
+                <div class="field-head"><label class="field-label" for="f-staffCount">직원 수</label></div>
+                <div class="numwrap numwrap-short">
+                  <input class="input num" id="f-staffCount" type="text" inputmode="numeric" data-field="staffCount" data-num placeholder="예: 2">
+                  <span class="suffix">명</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="step-foot">
+            <span class="step-foot-note">입력한 내용은 이 브라우저에만 임시저장됩니다.</span>
+            <button type="button" class="btn btn-primary btn-next" data-next="2">다음 단계<svg class="arr" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </footer>
+        </section>
+
+        <!-- ───────────── STEP 2 · PART 2 ───────────── -->
+        <section class="step-panel" data-step="2" hidden>
+          <header class="step-head">
+            <p class="step-eyebrow">STEP 02 — UNIT ECONOMICS</p>
+            <h2 class="step-title">PART 2. 핵심 숫자</h2>
+            <p class="step-lead">숫자가 있어야 진단이 정확해집니다. 정확하지 않으면 어림잡은 값으로 적어 주세요. 정말 모르겠으면 <b>모름</b>으로 표시하셔도 됩니다.</p>
+          </header>
+
+          <div class="fields">
+            <!-- 2-0 -->
+            <div class="field paste-field">
+              <div class="field-head">
+                <span class="qno">2-0</span>
+                <label class="field-label" for="f-survivalPaste">생존계산기 「요약 복사」 붙여넣기</label>
+                <span class="tag">선택 · 앱을 쓰셨다면</span>
+              </div>
+              <p class="field-hint">생존계산기 앱에서 <b>요약 복사</b>를 누른 결과를 그대로 붙여넣고 <b>요약에서 숫자 불러오기</b>를 누르면 2-1~2-5가 자동으로 채워집니다. 2-0을 붙여넣으면 2-1~2-8은 건너뛰셔도 됩니다.</p>
+              <textarea class="input textarea paste-ta" id="f-survivalPaste" data-field="survivalPaste" rows="4" placeholder="[생존계산기] 원두 200g&#10;· 판매가 19,000원 · 원가 8,500원 · 수수료 4%&#10;· 건당 남는 돈 9,740원 · 마진 51.3%&#10;· 월 고정비 400,000원 → 본전 판매 42개 (본전 매출 798,000원)"></textarea>
+              <div class="paste-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="btnParsePaste">요약에서 숫자 불러오기</button>
+                <span class="paste-msg" id="parseMsg" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field-group-label">직접 입력</div>
+
+            <div class="field-row field-row-3">
+              <div class="field" data-numfield="price">
+                <div class="field-head">
+                  <span class="qno">2-1</span>
+                  <label class="field-label" for="f-price">대표 상품의 판매가</label>
+                  <label class="unk"><input type="checkbox" data-unknown="price"><span>모름</span></label>
+                </div>
+                <p class="field-hint">한 건에 얼마에 파나요?</p>
+                <div class="numwrap">
+                  <input class="input num" id="f-price" type="text" inputmode="numeric" data-field="price" data-num placeholder="19000">
+                  <span class="suffix">원</span>
+                </div>
+              </div>
+              <div class="field" data-numfield="cost">
+                <div class="field-head">
+                  <span class="qno">2-2</span>
+                  <label class="field-label" for="f-cost">건당 원가</label>
+                  <label class="unk"><input type="checkbox" data-unknown="cost"><span>모름</span></label>
+                </div>
+                <p class="field-hint">매입 · 제작 · 배송비까지 한 건 팔 때 드는 돈</p>
+                <div class="numwrap">
+                  <input class="input num" id="f-cost" type="text" inputmode="numeric" data-field="cost" data-num placeholder="8500">
+                  <span class="suffix">원</span>
+                </div>
+              </div>
+              <div class="field" data-numfield="fee">
+                <div class="field-head">
+                  <span class="qno">2-3</span>
+                  <label class="field-label" for="f-fee">건당 수수료율</label>
+                  <label class="unk"><input type="checkbox" data-unknown="fee"><span>모름</span></label>
+                </div>
+                <p class="field-hint">플랫폼 · 결제 수수료</p>
+                <div class="numwrap">
+                  <input class="input num" id="f-fee" type="text" inputmode="decimal" data-field="fee" data-num data-decimal placeholder="4">
+                  <span class="suffix">%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-band" id="calcBand" aria-live="polite">
+              <div class="calc-top">
+                <div class="calc-main">
+                  <span class="calc-k">건당 남는 돈 · 공헌이익</span>
+                  <strong class="calc-v" id="calcUnit">—</strong>
+                </div>
+                <div class="calc-div" aria-hidden="true"></div>
+                <div class="calc-main">
+                  <span class="calc-k">마진율</span>
+                  <strong class="calc-v" id="calcMargin">—</strong>
+                </div>
+              </div>
+              <div class="calc-foot">
+                <span class="calc-bep" id="calcBep">판매가와 원가를 입력하면 건당 남는 돈과 마진율을 바로 계산합니다.</span>
+                <span class="calc-formula">건당 남는 돈 = 판매가 − 원가 − (판매가 × 수수료율)</span>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field" data-numfield="fixedCost">
+                <div class="field-head">
+                  <span class="qno">2-4</span>
+                  <label class="field-label" for="f-fixedCost">월 고정비 합계</label>
+                  <label class="unk"><input type="checkbox" data-unknown="fixedCost"><span>모름</span></label>
+                </div>
+                <p class="field-hint">월세, 기장료, 구독료, 직원 급여처럼 팔든 안 팔든 매달 나가는 돈</p>
+                <div class="numwrap">
+                  <input class="input num" id="f-fixedCost" type="text" inputmode="numeric" data-field="fixedCost" data-num placeholder="400000">
+                  <span class="suffix">원 / 월</span>
+                </div>
+              </div>
+              <div class="field" data-numfield="adSpend">
+                <div class="field-head">
+                  <span class="qno">2-5</span>
+                  <label class="field-label" for="f-adSpend">월 광고비</label>
+                  <label class="unk"><input type="checkbox" data-unknown="adSpend"><span>모름</span></label>
+                </div>
+                <p class="field-hint">없다면 0원</p>
+                <div class="numwrap">
+                  <input class="input num" id="f-adSpend" type="text" inputmode="numeric" data-field="adSpend" data-num placeholder="300000">
+                  <span class="suffix">원 / 월</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field qblock">
+              <div class="field-head">
+                <span class="qno">2-6</span>
+                <span class="field-label" id="lbl-q26">최근 1~3개월 평균 매출과 주문 수</span>
+              </div>
+              <p class="field-hint">예: 한 달 매출 65만 원, 38건</p>
+              <div class="field-row">
+                <div class="field subfield" data-numfield="avgRevenue">
+                  <div class="field-head">
+                    <label class="field-label" for="f-avgRevenue">평균 매출</label>
+                    <label class="unk"><input type="checkbox" data-unknown="avgRevenue"><span>모름</span></label>
+                  </div>
+                  <div class="numwrap">
+                    <input class="input num" id="f-avgRevenue" type="text" inputmode="numeric" data-field="avgRevenue" data-num placeholder="650000">
+                    <span class="suffix">원 / 월</span>
+                  </div>
+                </div>
+                <div class="field subfield" data-numfield="orders">
+                  <div class="field-head">
+                    <label class="field-label" for="f-orders">평균 주문 수</label>
+                    <label class="unk"><input type="checkbox" data-unknown="orders"><span>모름</span></label>
+                  </div>
+                  <div class="numwrap">
+                    <input class="input num" id="f-orders" type="text" inputmode="numeric" data-field="orders" data-num placeholder="38">
+                    <span class="suffix">건 / 월</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">2-7</span>
+                <label class="field-label" for="f-monthlyRecords">최근 1~3개월 월별 기록</label>
+                <span class="tag">아는 대로 · 없으면 모름</span>
+              </div>
+              <textarea class="input textarea" id="f-monthlyRecords" data-field="monthlyRecords" rows="2" maxlength="500" placeholder="예: 10월 52만 원·31건 / 11월 63만 원·36건 / 12월 68만 원·39건"></textarea>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">2-8</span>
+                <label class="field-label" for="f-targetProfit">이번 달 손에 쥐고 싶은 순수익</label>
+                <span class="tag">선택</span>
+              </div>
+              <div class="numwrap numwrap-half">
+                <input class="input num" id="f-targetProfit" type="text" inputmode="numeric" data-field="targetProfit" data-num placeholder="1000000">
+                <span class="suffix">원 / 월</span>
+              </div>
+            </div>
+          </div>
+
+          <footer class="step-foot">
+            <button type="button" class="btn btn-ghost btn-prev" data-prev="1"><svg class="arr arr-l" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16 10H5M9 5l-5 5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>이전</button>
+            <button type="button" class="btn btn-primary btn-next" data-next="3">다음 단계<svg class="arr" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </footer>
+        </section>
+
+        <!-- ───────────── STEP 3 · PART 3 ───────────── -->
+        <section class="step-panel" data-step="3" hidden>
+          <header class="step-head">
+            <p class="step-eyebrow">STEP 03 — PRODUCT · CONVERSION · TRAFFIC</p>
+            <h2 class="step-title">PART 3. 지금 어디가 막혔는가</h2>
+            <p class="step-lead">상품 · 전환 · 트래픽 세 곳은 Basecamp v2 세 권(상품 → 전환 → 트래픽)과 같은 순서입니다. <b>막힌 곳에만</b> 표시하고 적어 주세요. 잘 되고 있는 곳은 비워 두셔도 됩니다.</p>
+          </header>
+
+          <div class="fields">
+
+            <!-- 3-1 상품 -->
+            <div class="axis">
+              <div class="axis-head">
+                <span class="axis-no">3-1</span>
+                <div class="axis-name">
+                  <h3>상품 <span>PRODUCT</span></h3>
+                  <p>만들고 파는 것 자체가 막힐 때</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="field-head">
+                  <span class="field-label" id="lbl-pIssues">체크 — 지금 상품에서 막힌 것</span>
+                  <span class="tag">여러 개 가능</span>
+                </div>
+                <div class="chips" data-multi="pIssues" role="group" aria-labelledby="lbl-pIssues">
+                  <button type="button" class="chip" data-value="undecided" aria-pressed="false">무엇을 팔지 아직 못 정했어요</button>
+                  <button type="button" class="chip" data-value="whyUnknown" aria-pressed="false">상품은 있는데 사람들이 왜 사는지 잘 모르겠어요</button>
+                  <button type="button" class="chip" data-value="praiseNoBuy" aria-pressed="false">좋다고 말은 하는데 실제로는 안 사요</button>
+                  <button type="button" class="chip" data-value="noDiff" aria-pressed="false">다른 곳과 비교해서 뭐가 나은지 말이 안 나와요</button>
+                  <button type="button" class="chip" data-value="priceUnknown" aria-pressed="false">가격을 얼마로 해야 할지 모르겠어요</button>
+                  <button type="button" class="chip" data-value="noMargin" aria-pressed="false">팔수록 남는 돈이 없거나 손해예요</button>
+                  <button type="button" class="chip" data-value="none" aria-pressed="false">해당 없음</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-pBuyerWhy">이 상품을 사는 사람은 누구이고, 왜 사나요?</label></div>
+                <textarea class="input textarea" id="f-pBuyerWhy" data-field="pBuyerWhy" rows="2" maxlength="800" placeholder="예: 아침에 5분 만에 커피를 내리려는 직장인이에요. 원두 갈기도 같이 해 줘서 샀대요."></textarea>
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-pNotBuyReason">안 사는 사람은 뭐라고 하나요?</label></div>
+                <textarea class="input textarea" id="f-pNotBuyReason" data-field="pNotBuyReason" rows="2" maxlength="800" placeholder="예: 카페에서 사 마시면 된다고 해요."></textarea>
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-pAdvantage">다른 선택지와 비교해 내가 나은 점 한 가지</label></div>
+                <textarea class="input textarea" id="f-pAdvantage" data-field="pAdvantage" rows="2" maxlength="800" placeholder="예: 같은 값이면 원산지와 로스팅 날짜를 확실히 보여줘요."></textarea>
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-pPriceWorry">가격을 정하면서 고민한 점</label></div>
+                <textarea class="input textarea" id="f-pPriceWorry" data-field="pPriceWorry" rows="2" maxlength="800" placeholder="예: 19,000원이 비싼지, 15,000원으로 낮춰야 하는지 모르겠어요."></textarea>
+              </div>
+            </div>
+
+            <!-- 3-2 전환 -->
+            <div class="axis">
+              <div class="axis-head">
+                <span class="axis-no">3-2</span>
+                <div class="axis-name">
+                  <h3>전환 <span>CONVERSION</span></h3>
+                  <p>사려고 온 사람이 결제까지 가지 않을 때</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="field-head">
+                  <span class="field-label" id="lbl-cIssues">체크 — 지금 전환에서 막힌 것</span>
+                  <span class="tag">여러 개 가능</span>
+                </div>
+                <div class="chips" data-multi="cIssues" role="group" aria-labelledby="lbl-cIssues">
+                  <button type="button" class="chip" data-value="inquiryNoPay" aria-pressed="false">문의 · 방문은 오는데 결제가 안 돼요</button>
+                  <button type="button" class="chip" data-value="bounce" aria-pressed="false">상세페이지에 들어오긴 하는데 금방 나가요</button>
+                  <button type="button" class="chip" data-value="cartAbandon" aria-pressed="false">장바구니에 담고 결제를 안 해요</button>
+                  <button type="button" class="chip" data-value="priceDrop" aria-pressed="false">가격을 보면 연락이 끊겨요</button>
+                  <button type="button" class="chip" data-value="quoteNoClose" aria-pressed="false">견적 · 상담을 하고도 계약이 안 돼요</button>
+                  <button type="button" class="chip" data-value="checkoutExit" aria-pressed="false">결제 화면에서 빠져나가요</button>
+                  <button type="button" class="chip" data-value="none" aria-pressed="false">해당 없음</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-cWhereStop">사람들이 어느 지점까지 오다가 멈추나요?</label></div>
+                <textarea class="input textarea" id="f-cWhereStop" data-field="cWhereStop" rows="2" maxlength="800" placeholder="예: 랜딩 방문 300명 중 20명이 장바구니, 결제는 2명이에요."></textarea>
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-cLink">판매 페이지 · 상세페이지 · 견적서 링크</label></div>
+                <p class="field-hint">있으면 적어 주세요. 없으면 '없음'</p>
+                <input class="input" id="f-cLink" type="text" data-field="cLink" maxlength="300" placeholder="https:// — 없으면 '없음'">
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-cObjection">거절할 때 실제로 하는 말 2~3개 (들린 그대로)</label></div>
+                <textarea class="input textarea" id="f-cObjection" data-field="cObjection" rows="2" maxlength="800" placeholder="예: &quot;조금 더 생각해 볼게요&quot;, &quot;다른 데도 알아보고 연락드릴게요&quot;"></textarea>
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-cEditWish">판매 글에서 바꾸고 싶은 곳 한 군데</label></div>
+                <input class="input" id="f-cEditWish" type="text" data-field="cEditWish" maxlength="200" placeholder="예: 첫 화면 문구요.">
+              </div>
+            </div>
+
+            <!-- 3-3 트래픽 -->
+            <div class="axis">
+              <div class="axis-head">
+                <span class="axis-no">3-3</span>
+                <div class="axis-name">
+                  <h3>트래픽 <span>TRAFFIC</span></h3>
+                  <p>보는 사람이 너무 적거나, 봐도 늘지 않을 때</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="field-head">
+                  <span class="field-label" id="lbl-tIssues">체크 — 지금 트래픽에서 막힌 것</span>
+                  <span class="tag">여러 개 가능</span>
+                </div>
+                <div class="chips" data-multi="tIssues" role="group" aria-labelledby="lbl-tIssues">
+                  <button type="button" class="chip" data-value="noVisitors" aria-pressed="false">하루에 오는 사람이 거의 없어요</button>
+                  <button type="button" class="chip" data-value="noSource" aria-pressed="false">들어오는 사람 수는 아는데 어디서 왔는지 몰라요</button>
+                  <button type="button" class="chip" data-value="noViews" aria-pressed="false">콘텐츠를 올려도 조회가 안 나와요</button>
+                  <button type="button" class="chip" data-value="adsFail" aria-pressed="false">광고를 켜면 돈만 나가고 결과가 없어요 / 아직 못 켰어요</button>
+                  <button type="button" class="chip" data-value="noSearch" aria-pressed="false">검색해도 내 상품이 안 나와요</button>
+                  <button type="button" class="chip" data-value="oneChannel" aria-pressed="false">해 본 채널이 하나뿐이에요</button>
+                  <button type="button" class="chip" data-value="none" aria-pressed="false">해당 없음</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-tInflow">사람들은 주로 어디로 들어오나요?</label></div>
+                <textarea class="input textarea" id="f-tInflow" data-field="tInflow" rows="2" maxlength="800" placeholder="예: 인스타그램 3명, 지인 소개 2명, 네이버 검색 1명이에요. 하루에 5명 정도 와요."></textarea>
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-tTried">해 본 마케팅과 반응</label></div>
+                <textarea class="input textarea" id="f-tTried" data-field="tTried" rows="2" maxlength="800" placeholder="예: 인스타 릴스 10개를 올렸어요. 조회는 200~500회, 링크 클릭은 5번이었어요."></textarea>
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-tNumbers">하루 또는 한 달 유입 숫자</label><span class="tag">어림잡아도 됩니다</span></div>
+                <input class="input" id="f-tNumbers" type="text" data-field="tNumbers" maxlength="200" placeholder="예: 한 달 방문 400명, 문의 12건">
+              </div>
+              <div class="field">
+                <div class="field-head"><label class="field-label" for="f-tHardest">콘텐츠나 광고에서 막힌 곳</label></div>
+                <textarea class="input textarea" id="f-tHardest" data-field="tHardest" rows="2" maxlength="800" placeholder="예: 무슨 글을 올려야 할지 모르겠어요. 광고는 하루 1만 원씩 나가는데 문의가 없어요."></textarea>
+              </div>
+            </div>
+
+          </div>
+
+          <footer class="step-foot">
+            <button type="button" class="btn btn-ghost btn-prev" data-prev="2"><svg class="arr arr-l" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16 10H5M9 5l-5 5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>이전</button>
+            <button type="button" class="btn btn-primary btn-next" data-next="4">다음 단계<svg class="arr" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </footer>
+        </section>
+
+        <!-- ───────────── STEP 4 · PART 4 ───────────── -->
+        <section class="step-panel" data-step="4" hidden>
+          <header class="step-head">
+            <p class="step-eyebrow">STEP 04 — PRIORITY &amp; GOAL</p>
+            <h2 class="step-title">PART 4. 제일 급한 고민과 원하는 결과</h2>
+            <p class="step-lead">세 곳을 다 고치려 하면 아무것도 바뀌지 않습니다. 딱 하나만 고른다면 무엇부터인지 정합니다.</p>
+          </header>
+
+          <div class="fields">
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">4-1</span>
+                <span class="field-label" id="lbl-bottleneck">딱 하나만 고른다면, 지금 가장 급한 곳은 어디인가요?</span>
+                <span class="tag">하나만</span>
+              </div>
+              <div class="radio-grid radio-grid-2" role="radiogroup" aria-labelledby="lbl-bottleneck">
+                <label class="radio-card"><input type="radio" name="bottleneck" value="product"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>상품</b><i>무엇을 팔지, 왜 안 사는지, 가격</i></span></label>
+                <label class="radio-card"><input type="radio" name="bottleneck" value="conversion"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>전환</b><i>사려는 사람이 결제까지 안 감</i></span></label>
+                <label class="radio-card"><input type="radio" name="bottleneck" value="traffic"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>트래픽</b><i>보는 사람이 너무 적음</i></span></label>
+                <label class="radio-card"><input type="radio" name="bottleneck" value="other"><span class="rc-dot" aria-hidden="true"></span><span class="rc-body"><b>기타</b><i>위 세 곳 외의 문제</i></span></label>
+              </div>
+              <div class="field field-cond" id="bottleneckOtherField" hidden>
+                <div class="field-head"><label class="field-label" for="f-bottleneckOther">기타 — 가장 급한 곳</label></div>
+                <input class="input" id="f-bottleneckOther" type="text" data-field="bottleneckOther" placeholder="예: 시간이 없어서 아무것도 못 하고 있어요" maxlength="80">
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-head"><label class="field-label" for="f-bottleneckLine">그 문제를 한 문장으로 적어 주세요</label></div>
+              <textarea class="input textarea" id="f-bottleneckLine" data-field="bottleneckLine" rows="2" maxlength="600" placeholder="예: 가격만 보면 다들 나가요. 19,000원이 문제인지 상세페이지가 문제인지 모르겠어요."></textarea>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">4-2</span>
+                <label class="field-label" for="f-goal30">30일 뒤 어떤 상태면 됐다고 느낄까요?</label>
+              </div>
+              <p class="field-hint">숫자로 적을 수 있으면 더 좋습니다.</p>
+              <textarea class="input textarea" id="f-goal30" data-field="goal30" rows="2" maxlength="600" placeholder="예: 월 순이익 50만 원, 한 달에 30건 팔기."></textarea>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">4-3</span>
+                <label class="field-label" for="f-triedFailed">이미 해 봤는데 안 통했던 것</label>
+                <span class="tag">있다면</span>
+              </div>
+              <textarea class="input textarea" id="f-triedFailed" data-field="triedFailed" rows="2" maxlength="800" placeholder="예: 가격을 15,000원으로 내렸더니 3건 더 팔렸는데 남는 돈은 그대로 0원이었어요."></textarea>
+            </div>
+          </div>
+
+          <footer class="step-foot">
+            <button type="button" class="btn btn-ghost btn-prev" data-prev="3"><svg class="arr arr-l" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16 10H5M9 5l-5 5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>이전</button>
+            <button type="button" class="btn btn-primary btn-next" data-next="5">다음 단계<svg class="arr" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </footer>
+        </section>
+
+        <!-- ───────────── STEP 5 · PART 5 ───────────── -->
+        <section class="step-panel" data-step="5" hidden>
+          <header class="step-head">
+            <p class="step-eyebrow">STEP 05 — SUBMIT</p>
+            <h2 class="step-title">PART 5. 답장 받을 곳과 참고 링크</h2>
+            <p class="step-lead">마지막 단계입니다. 브리프를 완성하면 운영자에게 보낼 수 있는 상태로 정리됩니다.</p>
+          </header>
+
+          <div class="fields">
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">5-1</span>
+                <label class="field-label" for="f-email">답장 받을 이메일</label>
+                <span class="tag tag-req">꼭 적어 주세요</span>
+              </div>
+              <input class="input" id="f-email" type="email" data-field="email" autocomplete="email" inputmode="email" placeholder="name@example.com" maxlength="120">
+              <p class="field-error" id="emailError" hidden>이메일 주소를 다시 확인해 주세요. 예: name@example.com</p>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">5-2</span>
+                <label class="field-label" for="f-name">불러드릴 이름</label>
+              </div>
+              <p class="field-hint">닉네임이나 상호면 충분합니다.</p>
+              <input class="input" id="f-name" type="text" data-field="name" autocomplete="name" placeholder="예: 재현 / 모닝브루 대표" maxlength="60">
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">5-3</span>
+                <label class="field-label" for="f-links">참고 링크</label>
+                <span class="tag">선택</span>
+              </div>
+              <p class="field-hint">판매 페이지, 상세페이지, 인스타그램·스레드, 블로그 등 — 한 줄에 하나씩 적어 주세요.</p>
+              <textarea class="input textarea" id="f-links" data-field="links" rows="3" maxlength="1000" placeholder="1. https://instagram.com/...&#10;2. https://smartstore.naver.com/...&#10;3. https://..."></textarea>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <span class="qno">5-4</span>
+                <label class="field-label" for="f-extra">추가로 하고 싶은 말</label>
+                <span class="tag">선택</span>
+              </div>
+              <textarea class="input textarea" id="f-extra" data-field="extra" rows="3" maxlength="1000" placeholder="궁금한 점이나 미리 알려 주고 싶은 상황이 있다면 자유롭게 적어 주세요."></textarea>
+            </div>
+
+            <div class="notice" aria-label="제출 안내">
+              <h3 class="notice-title">제출 안내</h3>
+              <ul class="notice-list">
+                <li><span>제출 기한</span><b>파일을 받은 날부터 30일 안에 1회</b></li>
+                <li><span>회신 시점</span><b>보내주신 날부터 영업일 3~5일 안에 이메일로</b></li>
+                <li><span>회신 내용</span><b>상세 진단 1회 + 추가 질문 1~2회 이메일 대화</b></li>
+                <li><span>제외</span><b>대면 · 화상 미팅</b></li>
+                <li><span>적지 말 것</span><b>주민등록번호 · 계좌번호 · 카드번호</b></li>
+                <li><span>개인정보</span><b>보내주신 내용은 진단 답장을 쓰는 데만 쓰고 다른 곳에 보여주지 않습니다.</b></li>
+              </ul>
+              <p class="notice-foot">모르는 칸이 남아 있어도 그대로 보내 주세요.</p>
+            </div>
+          </div>
+
+          <footer class="step-foot">
+            <button type="button" class="btn btn-ghost btn-prev" data-prev="4"><svg class="arr arr-l" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16 10H5M9 5l-5 5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>이전</button>
+            <button type="button" class="btn btn-primary btn-finish" id="btnFinish">브리프 완성하기<svg class="arr" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </footer>
+        </section>
+
+      </form>
+    </div>
+
+    <!-- 우측: 실시간 브리프 프리뷰 (PC) -->
+    <aside class="preview-col" aria-label="내 비즈니스 진단 브리프 실시간 미리보기">
+      <div class="preview-card" id="previewCard"></div>
+      <p class="preview-foot">입력하는 대로 오른쪽 브리프가 실시간으로 채워집니다.</p>
+    </aside>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     DONE VIEW
+     ============================================================ -->
+<section class="view view-done" id="viewDone" hidden>
+  <div class="done-wrap">
+
+    <header class="done-hero">
+      <div class="done-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <p class="eyebrow">BRIEF COMPLETE</p>
+      <h1>비즈니스 진단 브리프가 완성되었습니다</h1>
+      <p class="done-sub">아래 접수 번호를 확인하고, 브리프를 운영자에게 보내주세요. 영업일 3~5일 안에 1:1 상세 진단으로 회신드립니다.</p>
+    </header>
+
+    <div class="receipt">
+      <div class="receipt-main">
+        <span class="receipt-k">접수 번호</span>
+        <strong class="receipt-no" id="receiptNo">BC-20261230-XXXX</strong>
+      </div>
+      <div class="receipt-side">
+        <div><span>작성일</span><b id="receiptDate">—</b></div>
+        <div><span>브리프 완성도</span><b id="receiptPct">—</b></div>
+      </div>
+    </div>
+
+    <section class="done-sec send">
+      <div class="sec-row">
+        <h2 class="sec-title">브리프 보내기</h2>
+        <span class="sec-meta">세 가지 방법 중 편한 것 하나</span>
+      </div>
+      <div class="send-grid">
+        <article class="send-card">
+          <span class="send-no">01</span>
+          <h3>진단 브리프 전체 복사</h3>
+          <p>이메일 본문에 그대로 붙여넣을 수 있는 텍스트로 복사합니다.</p>
+          <button type="button" class="btn btn-secondary" id="btnCopyAll">전체 복사</button>
+        </article>
+        <article class="send-card send-card-primary">
+          <span class="send-no">02</span>
+          <h3>이메일로 바로 보내기</h3>
+          <p>메일 앱이 열리고 제목과 본문이 채워집니다. 본문이 길면 '전체 복사'로 이어 붙여 주세요. 제목은 <b>[1:1 진단]</b>으로 시작합니다.</p>
+          <button type="button" class="btn btn-primary" id="btnMailto">메일 앱 열기</button>
+          <p class="send-to">수신 <b>베이스캠프 운영자</b></p>
+        </article>
+        <article class="send-card">
+          <span class="send-no">03</span>
+          <h3>진단서 파일 저장</h3>
+          <p>인쇄·보관용 리포트로 내려받거나 PDF로 인쇄합니다.</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary btn-sm" id="btnDownloadTxt">.txt 저장</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnDownloadHtml">.html 저장</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnPrint">인쇄 · PDF</button>
+          </div>
+        </article>
+      </div>
+      <div class="endpoint" id="endpointBox" hidden>
+        <button type="button" class="btn btn-primary btn-xl" id="btnSubmitOnline">온라인으로 바로 제출</button>
+        <p class="endpoint-status" id="endpointStatus" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="done-sec done-brief">
+      <div class="sec-row">
+        <h2 class="sec-title">내 비즈니스 진단 브리프</h2>
+        <span class="sec-meta" id="doneBriefMeta"></span>
+      </div>
+      <div class="doc" id="doneBrief"></div>
+    </section>
+
+    <section class="done-sec next">
+      <h2 class="sec-title">다음 절차</h2>
+      <ol class="timeline">
+        <li>
+          <span class="tl-no">01</span>
+          <div><h3>브리프 제출</h3><p>위 방법으로 브리프를 보내주세요. 파일을 받은 날부터 30일 안에 1회 제출입니다.</p></div>
+        </li>
+        <li>
+          <span class="tl-no">02</span>
+          <div><h3>1:1 상세 진단 회신</h3><p>영업일 3~5일 안에, 가장 먼저 고칠 곳 하나와 앞으로 7일·30일 동안 할 일을 이메일로 정리해 드립니다.</p></div>
+        </li>
+        <li>
+          <span class="tl-no">03</span>
+          <div><h3>추가 질문 1~2회 이메일 대화</h3><p>회신 후 같은 이메일 스레드에서 이어집니다. 대면·화상 미팅은 포함되지 않습니다.</p></div>
+        </li>
+      </ol>
+      <p class="done-sign">모르는 칸이 남아 있어도 그대로 보내 주세요. — 베이스캠프 운영자 드림</p>
+    </section>
+
+    <div class="done-actions">
+      <button type="button" class="btn btn-ghost" id="btnEdit">내용 수정하기</button>
+      <button type="button" class="btn btn-ghost btn-danger" id="btnReset">처음부터 새로 쓰기</button>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- 모바일 미리보기 시트 -->
+<div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+<section class="sheet" id="previewSheet" hidden aria-label="내 브리프 미리보기">
+  <div class="sheet-head">
+    <span>내 비즈니스 진단 브리프</span>
+    <button type="button" class="sheet-close" id="btnSheetClose" aria-label="미리보기 닫기">닫기</button>
+  </div>
+  <div class="sheet-body" id="sheetBody"></div>
+</section>
+
+<!-- 모바일 하단 바 -->
+<div class="mobile-bar" id="mobileBar" hidden>
+  <button type="button" class="mb-preview" id="btnPreviewToggle" aria-controls="previewSheet" aria-expanded="false">
+    <span class="mb-pk">내 브리프</span>
+    <span class="mb-pv" id="mbPct">0%</span>
+  </button>
+  <button type="button" class="btn btn-primary mb-next" id="btnMobileNext">다음 단계</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="printArea" class="print-area" aria-hidden="true"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
